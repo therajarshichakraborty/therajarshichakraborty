@@ -1,4 +1,4 @@
-# Hello, I'm Rajarshi Chakraborty (RC)
+# Hello, I'm Rajarshi Chakraborty ( RC )
 
 Full-Stack Developer specializing in robust backend systems & AI Engineer.
 
@@ -12,12 +12,12 @@ I build production-grade software with a strong emphasis on scalability, reliabi
 ### Tech Stack
 
 * **Languages:** TypeScript, Java, Go, Python
-* **Frontend:** Next, React
+* **Frontend:** Next, React, Remix
 * **Backend:** Node, Express, Nest, Fastify, tRPC, GraphQL
 * **Mobile:** React Native, Expo, Supabase
 * **Databases:** PostgreSQL, MongoDB, SQLite, Redis, Drizzle, Prisma
 * **AI & LLMs:** OpenAI, Anthropic, LangChain, LangGraph, Inngest
-* **Infrastructure:** Docker, Kubernetes, CI/CD
+* **Infrastructure:** Docker, Kubernetes, CI/CD, Terraform
 
 ### Featured Projects
 
