@@ -11,9 +11,11 @@
 
 <br>
 
+<h3>
 I build backend-heavy products meant to survive real traffic: typed APIs, event-driven services, and LLM features shipped with evals and observability from day one. I learn by building systems end to end, and I like understanding them from first principles.
+</h3>
 
-**What I've been building**
+### What I've been building
 
 - **ReviewRay**: a GitHub App that reviews pull requests with AI
 - **Talk to Your GitHub**: chat with your commits, PRs, issues and repos instead of clicking through GitHub's UI
@@ -43,6 +45,6 @@ Always up for ambitious open-source work, developer tools, and large-scale syste
 
 - **Email:** [rajarshichakraborty2005@gmail.com](mailto:rajarshichakraborty2005@gmail.com)
 - **Contact / WhatsApp:** +91 8001950250
-- **Portfolio:** [rajarshis-portfolio.vercel.app](https://rajarshis-portfolio.vercel.app/)
-- **LeetCode:** [leetcode.com/u/rajarshi_2005](https://leetcode.com/u/rajarshi_2005/)
-- **Blog:** [hashnode.com/@Rajarshi2005](https://hashnode.com/@Rajarshi2005)
+- **Portfolio:** [Portfolio](https://rajarshis-portfolio.vercel.app/)
+- **LeetCode:** [LeetCode](https://leetcode.com/u/rajarshi_2005/)
+- **Blog:** [HashNode](https://hashnode.com/@Rajarshi2005)
