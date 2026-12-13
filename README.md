@@ -32,7 +32,7 @@ I'm currently focused on building enterprise-scale applications, mastering distr
 </p>
 
 # Contacts:
-- **How to reach me:** rajarshi29032005@gmail.com & rajarshichakraborty2005@gmail.com
+- **How to reach me:** rajarshichakraborty2005@gmail.com
 - **Contact / WhatsApp:** +91 8001950250
 - **Portfolio:** [Visit Portfolio](https://rajarshis-portfolio.vercel.app/)
 - **LeetCode:** [Visit LeetCode](https://leetcode.com/u/rajarshi_2005/)
