@@ -9,16 +9,7 @@ Computer Science & Engineering undergrad ( Class of 2027 ) passionate about **so
 I build production-grade software with a strong emphasis on scalability, reliability, clean architecture, and developer experience. My interests span backend engineering, cloud-native systems, workflow automation, modern AI integrations, and building products that solve real-world problems.
 </p>
 
-```ts
-const rajarshi = {
-  role: "Full-Stack Developer & AI Engineer",
-  education: "B.Tech CSE (IoT), class of 2027",
-  focus: ["Backend Systems", "Distributed Systems", "System Design", "AI-native Products"],
-  currentlyBuilding: ["ReviewRay", "Synapse UI", "Zenith CLI", "talk-to-your-github", "ExeOS-AI"],
-  openTo: ["SWE/SDE Internships", "Full-Time Rols", "Open Source", "Developer Tools"],
-};
-```
-### Tech Stack
+### Tech Stack:
 
 * **Languages:** TypeScript, Java, Go, Python
 * **Frontend:** Next, React, Remix
@@ -28,7 +19,7 @@ const rajarshi = {
 * **AI & LLMs:** RAG, MCP, OpenAI, Anthropic, LangChain, LangGraph, Inngest, LLMOps & Observability, Evals
 * **Infrastructure:** Docker, Kubernetes, CI/CD, Terraform
 
-### Featured Projects
+### Featured Projects:
 
 * **ReviewRay** : AI-powered code review engine that delivers intelligent code analysis, actionable feedback, and developer-focused insights using modern LLMs.
 * **Post Meridian** : A modern AI-powered social media management platform for creating, scheduling, and managing content across multiple platforms.
@@ -42,7 +33,7 @@ I'm currently focused on building enterprise-scale applications, mastering distr
 </p>
 
 # Contacts:
-- **How to reach me:** rajarshi29032005@gmail.com & rajarshichakraborty2005@gmail.com
+- **How to reach me:** rajarshichakraborty2005@gmail.com
 - **Contact / WhatsApp:** +91 8001950250
 - **Portfolio:** [Visit Portfolio](https://rajarshis-portfolio.vercel.app/)
 - **LeetCode:** [Visit LeetCode](https://leetcode.com/u/rajarshi_2005/)
