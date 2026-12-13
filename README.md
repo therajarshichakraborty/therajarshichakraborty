@@ -1,6 +1,6 @@
 # Hello, I'm Rajarshi Chakraborty
 
-Full-Stack Developer specializing in robust backend systems & AI Engineer.
+### Full-Stack Developer specializing in robust backend systems & AI Engineer.
 
 <p>
 Computer Science & Engineering undergrad ( Class of 2027 ) passionate about **software engineering, distributed systems, AI-powered applications, system design, and high-performance full-stack development**.
@@ -8,7 +8,7 @@ Computer Science & Engineering undergrad ( Class of 2027 ) passionate about **so
 I build production-grade software with a strong emphasis on scalability, reliability, clean architecture, and developer experience. My interests span backend engineering, cloud-native systems, workflow automation, modern AI integrations, and building products that solve real-world problems.
 </p>
 
-### Tech Stack
+# Tech Stack
 
 * **Languages:** TypeScript, Java, Go, Python
 * **Backend:** Node, Express, Nest, Fastify, tRPC, GraphQL, gRPC, Kafka
@@ -17,14 +17,6 @@ I build production-grade software with a strong emphasis on scalability, reliabi
 * **Databases:** PostgreSQL, MongoDB, Mongoose, SQLite, Redis, Drizzle, Prisma
 * **AI & LLMs:** OpenAI, Anthropic, LangChain, LangGraph, Inngest, RAG, MCP, LLMOps & Observability, Evals
 * **Infrastructure:** Docker, Kubernetes, CI/CD, Terraform
-
-### Featured Projects
-
-* **ReviewRay** : AI-powered code review engine that delivers intelligent code analysis, actionable feedback, and developer-focused insights using modern LLMs.
-* **Post Meridian** : A modern AI-powered social media management platform for creating, scheduling, and managing content across multiple platforms.
-* **Talk to your Github** :  a platform to talk to your github in natural languages.
-* **Synapse UI** : An open-source, modern React component library built with Next.js, TypeScript, Tailwind CSS, and shadcn-inspired design principles for building beautiful, accessible applications.
-* **Zenith CLI** : A developer-focused AI coding assistant for the terminal that streamlines software development with intelligent code generation, project scaffolding, debugging assistance, and automation directly from the command line.
 
 I'm currently focused on building enterprise-scale applications, mastering distributed systems and system design, and developing AI-native products that improve developer productivity.
 
