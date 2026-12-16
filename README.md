@@ -1,6 +1,6 @@
-<p>
+<b>
 I build backend-heavy products meant to survive real traffic: typed APIs, event-driven services, and LLM features shipped with evals and observability from day one. I learn by building systems end to end, and I like understanding them from first principles. I care about the unglamorous parts that keep systems alive: clean data models, idempotent jobs, sensible caching, and failure handling that degrades gracefully instead of crashing. Good software to me is code that's easy to read, easy to test, and easy to change six months later.
-</p>
+</b>
 
 
 ### What I've been building
