@@ -1,15 +1,3 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=44&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=650&height=80&lines=Hello,+I'm+Rajarshi+Chakraborty " alt="Hi, I'm Rajarshi Chakraborty" />
-</p>
-
-<p align="center">
-  <b>Full-Stack & AI Engineer</b><br>
-  <b>Backend systems · Distributed architecture · AI-native products</b>
-  <br>
-  <b>Kolkata, West Berngal, India · Open to SWE internship & full-time roles</b>
-</p>
-
-
 <p>
 I build backend-heavy products meant to survive real traffic: typed APIs, event-driven services, and LLM features shipped with evals and observability from day one. I learn by building systems end to end, and I like understanding them from first principles. I care about the unglamorous parts that keep systems alive: clean data models, idempotent jobs, sensible caching, and failure handling that degrades gracefully instead of crashing. Good software to me is code that's easy to read, easy to test, and easy to change six months later.
 </p>
@@ -23,7 +11,7 @@ I build backend-heavy products meant to survive real traffic: typed APIs, event-
 - **Synapse UI**: my own React and Next.js component library
 - **ExeOS-AI**: an AI executive operating system that manages email, calendars, tasks and workflows, so professionals can automate routine work and focus on what matters
 - **Research**: weather forecasting models at my university
-- **Learning**: going deep on system design, from LLD to large-scale distributed systems
+- **Learning**: going deep on **system design**, from **LLD** to large-scale distributed systems
 
 Always up for ambitious open-source work, developer tools, and large-scale systems.
 
@@ -48,3 +36,7 @@ Always up for ambitious open-source work, developer tools, and large-scale syste
 - **Portfolio:** [Portfolio](https://rajarshis-portfolio.vercel.app/)
 - **LeetCode:** [LeetCode](https://leetcode.com/u/rajarshi_2005/)
 - **Blog:** [HashNode](https://hashnode.com/@Rajarshi2005)
+
+**Open to SDE/SWE Internship & Full-time roles**
+<br>
+**Kolkata, West Bengal, India**
