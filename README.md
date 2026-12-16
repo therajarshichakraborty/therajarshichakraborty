@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=44&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=80&lines=Hi,+I'm+Rajarshi+Chakraborty" alt="Hi, I'm Rajarshi Chakraborty" />
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=44&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=650&height=80&lines=Hello,+I'm+Rajarshi+Chakraborty " alt="Hi, I'm Rajarshi Chakraborty" />
 </p>
 
 <p align="center">
