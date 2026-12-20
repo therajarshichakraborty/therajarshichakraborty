@@ -6,6 +6,7 @@ I build backend-heavy products meant to survive real traffic: typed APIs, event-
 ### What I've been building
 
 - **ReviewRay**: a GitHub App that reviews pull requests with AI
+- **justBuild**: a web based code editor
 - **Talk to Your GitHub**: chat with your commits, PRs, issues and repos instead of clicking through GitHub's UI
 - **Zenith CLI**: a developer command-line tool
 - **Synapse UI**: my own React and Next.js component library
